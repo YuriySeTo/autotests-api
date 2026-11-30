@@ -1,0 +1,106 @@
+# -----------------------------------------------------------------------------
+# GitLab CI pipeline: запуск API-тестов и публикация Allure отчёта
+# -----------------------------------------------------------------------------
+
+stages:
+  - test
+  - report
+  - deploy
+
+# -----------------------------------------------------------------------------
+# Джоба 1: run-tests — только запуск тестов
+# -----------------------------------------------------------------------------
+run-tests:
+  stage: test
+  image: ubuntu:24.04
+
+  # Разрешаем пайплайну продолжить, даже если тесты упали
+  allow_failure: true
+
+  variables:
+    APP_HOST: "http://localhost:8000"
+    DATABASE_URL: "sqlite+aiosqlite:///./local.db"
+    JWT_ALGORITHM: "HS256"
+    JWT_SECRET_KEY: "qa-automation-engineer-api-course-secret-key"
+    JWT_ACCESS_TOKEN_EXPIRE: 1800
+    JWT_REFRESH_TOKEN_EXPIRE: 5184000
+
+  before_script:
+    - apt-get update
+    # Устанавливаем только то, что нужно для тестов (без Java, wget, tar)
+    - apt-get install -y python3.12 python3.12-venv python3-pip git
+
+    # Настройка Python
+    - python3.12 -m venv venv
+    - source venv/bin/activate
+    - pip install -r requirements.txt
+
+  script:
+    # Клонирование и запуск сервера
+    - git clone https://github.com/Nikita-Filonov/qa-automation-engineer-api-course.git
+    - pip install -r qa-automation-engineer-api-course/requirements.txt
+    - uvicorn main:app --host 0.0.0.0 --port 8000 --app-dir ./qa-automation-engineer-api-course &
+    - sleep 3
+
+    # Запуск тестов
+    - pytest -m regression --alluredir=allure-results --numprocesses 2
+
+  artifacts:
+    paths:
+      - allure-results/     # Сохраняем ТОЛЬКО результаты тестов
+    expire_in: 7 days
+    when: always
+
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "main"'
+
+# -----------------------------------------------------------------------------
+# Джоба 2: publish-report — скачивание результатов и генерация отчета
+# -----------------------------------------------------------------------------
+publish-report:
+  stage: report
+  image: ubuntu:24.04
+
+  before_script:
+    - apt-get update
+    # Устанавливаем Java, wget, tar для работы с Allure CLI
+    - apt-get install -y openjdk-11-jre wget tar
+
+    # Скачиваем и распаковываем Allure CLI
+    - wget https://github.com/allure-framework/allure2/releases/download/2.32.0/allure-2.32.0.tgz
+    - tar -xvf allure-2.32.0.tgz
+
+  script:
+    # Генерируем HTML-отчет из скачанных артефактов
+    - allure-2.32.0/bin/allure generate allure-results -o allure-report --clean
+
+  artifacts:
+    paths:
+      - allure-report/      # Сохраняем сгенерированный HTML-отчет
+    expire_in: 7 days
+    when: always
+
+  # Ждем завершения run-tests
+  needs: [ "run-tests" ]
+
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "main"'
+
+# -----------------------------------------------------------------------------
+# Джоба 3: pages — публикация на GitLab Pages
+# -----------------------------------------------------------------------------
+pages:
+  stage: deploy
+  script:
+    - mkdir -p public
+    - cp -r allure-report/* public/
+
+  artifacts:
+    paths:
+      - public
+
+  # Ждем завершения publish-report
+  needs: [ "publish-report" ]
+
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "main"'
