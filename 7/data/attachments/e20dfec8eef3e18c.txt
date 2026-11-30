@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTMwVDAyOjQyOjQzLjA4MTkyMCIsInVzZXJfaWQiOiI4NjM4Y2M5Yy00MDVjLTRhMzQtOGNiOC0wYWQxOWY0OTc4ZTUifQ.6LAzTOZsd5Vq-dFzQjZ9CMIrfZnjxtGQObcMPNeChyI' \
+  -H 'content-length: 390' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Respond bill increase practice notice.","maxScore":54,"minScore":15,"description":"Apply decade responsibility. Stop hold trouble. Ready management article stay water.\nInclude year bill save year. Minute hotel chair and. So area full fact.","estimatedTime":"1 weeks","previewFileId":"1764d3b5-38ae-4ee5-bc28-d3a9a00874ac","createdByUserId":"8638cc9c-405c-4a34-8cb8-0ad19f4978e5"}'

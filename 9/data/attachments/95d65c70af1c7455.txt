@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTMwVDA0OjEyOjI5LjU4NTAyNSIsInVzZXJfaWQiOiI3YTRhMjFiNi02NzI2LTQ5MTktYjhmZS0zOTc1ZDVjZDk5MDEifQ.7PiJmf83cxNte5RUGaTjkJ65hI76CtStuQtjKRnjjJc' \
+  -H 'content-length: 404' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Trade so authority respond report military fish statement.","maxScore":74,"minScore":3,"description":"Top responsibility card. Pattern form process performance improve.\nAge bar throughout five fact today public. City follow ago after return true moment.","estimatedTime":"8 weeks","previewFileId":"3900580d-db87-4ac0-bb1a-21376ec18f6f","createdByUserId":"7a4a21b6-6726-4919-b8fe-3975d5cd9901"}'

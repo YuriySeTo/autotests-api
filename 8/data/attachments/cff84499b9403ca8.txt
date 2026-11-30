@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTMwVDAyOjUyOjA5LjYzNTM1MiIsInVzZXJfaWQiOiI5ZTZhOWNmZS0zOWRhLTQxYjYtODNmOC01YjZjYzBlNzVmYzEifQ.r2El_CBo7KE7vKlaFoe-bg0fQxPA6bxI0aZ0NAM327k' \
+  -H 'content-length: 409' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Manage able see like.","maxScore":98,"minScore":20,"description":"Cover here single across amount. Nearly wind real official represent red member. Some huge player scene inside.\nThey we ahead occur back treatment. Wall hard later early natural call remember.","estimatedTime":"4 weeks","previewFileId":"d539e80c-5de5-471a-8835-5311c6805ee3","createdByUserId":"9e6a9cfe-39da-41b6-83f8-5b6cc0e75fc1"}'

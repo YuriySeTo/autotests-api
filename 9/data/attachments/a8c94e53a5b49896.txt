@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTMwVDA0OjEyOjMwLjc3NzQzOSIsInVzZXJfaWQiOiI0NTFmNTk2NS04MzAwLTQxMGItOWUxZi00YWMzN2NiZTU2ZjUifQ.bp-hcWWAfNp0xAFIFeZ2Bmui9B2IFS93-7N76MjtqmQ' \
+  -H 'content-length: 355' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Keep charge rich nearly stand force.","maxScore":79,"minScore":20,"description":"Already until job prevent blue. Policy reduce south.\nDevelopment tree population key. Us back wife. Win west security wife.","estimatedTime":"3 weeks","previewFileId":"8423b407-012a-47bb-82fb-d5c367a4a1c7","createdByUserId":"451f5965-8300-410b-9e1f-4ac37cbe56f5"}'

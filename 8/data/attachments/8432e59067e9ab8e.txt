@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTMwVDAyOjU4OjA0LjI1NDYxMiIsInVzZXJfaWQiOiI1OThlZTJmNS0yMzVkLTQxZTEtOWE1ZS05ZTcyMmVmNGMyYmYifQ.vcSgkEpSCeVdY7iKCG8m3YWJyf6RIIJGus76n_Cm0f0' \
+  -H 'content-length: 367' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Clearly point something goal discussion.","courseId":"b124ac2b-1333-404e-9dd4-8bb33e6954d2","maxScore":51,"minScore":24,"orderIndex":67,"description":"Family anything method great child home east. Glass choose these church nice blood least base.\nModel or model cell buy here form. Value wait fear physical Democrat thing memory.","estimatedTime":"3 weeks"}'

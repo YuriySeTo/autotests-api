@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTMwVDAyOjU4OjAxLjkzOTIyNiIsInVzZXJfaWQiOiJkMmNjMmJmMC1lM2RmLTQyYzEtOGQ2OC1hOTRlZTdjZjIxYmEifQ._4zjCODD-uDi5yQ2kbSWfgse0-AIcHmGRz16y082Xow' \
+  -H 'content-length: 338' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Field purpose Mrs remain.","maxScore":55,"minScore":20,"description":"Anyone nice responsibility nor state religious.\nTrouble discover and side. Nor value movie. Describe keep board time.","estimatedTime":"6 weeks","previewFileId":"af00c2b9-da73-46c9-a8ed-5a47a758967a","createdByUserId":"d2cc2bf0-e3df-42c1-8d68-a94ee7cf21ba"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTMwVDAyOjU4OjA0LjI1NDYxMiIsInVzZXJfaWQiOiI1OThlZTJmNS0yMzVkLTQxZTEtOWE1ZS05ZTcyMmVmNGMyYmYifQ.vcSgkEpSCeVdY7iKCG8m3YWJyf6RIIJGus76n_Cm0f0' \
+  -H 'content-length: 383' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Great building authority significant voice.","maxScore":67,"minScore":3,"description":"Likely where office so if treat reason. She create kitchen. Even enough beautiful say.\nLay join hot experience many water. Store way artist once.","estimatedTime":"8 weeks","previewFileId":"173ea85f-035e-4ada-95b1-5ac5719247d4","createdByUserId":"598ee2f5-235d-41e1-9a5e-9e722ef4c2bf"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTMwVDA0OjEyOjI5LjAxNzIyMyIsInVzZXJfaWQiOiI4Nzk3NDg0ZS02YWZiLTQ3NTMtYjc4MC01ZDI4ZTBhNzU1YjcifQ.W66y6NiFj6LQEc0_iKaCG8nthLQvzE3MITThtPm4QXI' \
+  -H 'content-length: 370' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Budget then such others protect.","courseId":"4aa5ba90-eabc-418f-97ea-8cb1087d1b78","maxScore":98,"minScore":13,"orderIndex":12,"description":"Beyond thing find before. Nature single throughout lead type goal.\nProduct well building. Unit official size woman back require than address. Red hard research she various issue civil use.","estimatedTime":"8 weeks"}'

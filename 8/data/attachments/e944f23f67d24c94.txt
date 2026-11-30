@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTMwVDAyOjU4OjA0LjAxNTg1OSIsInVzZXJfaWQiOiI5YWUyMDZjOC04Njg4LTRkZmUtYTM4My0zYzBiYTE0YjNiMTEifQ.n4WzoxzdEnxcfBA37AbHTvFeYvgcz1G0cr3NFuazCSU' \
+  -H 'content-length: 299' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Hit day market back you scene statement.","maxScore":63,"minScore":4,"description":"Not trade after pick different tree about better. Cause so drop.","estimatedTime":"10 weeks","previewFileId":"d50d2c6d-6857-4ad9-8e5f-3df8071642db","createdByUserId":"9ae206c8-8688-4dfe-a383-3c0ba14b3b11"}'

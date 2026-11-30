@@ -1,0 +1,38 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"
+        Тест проверяет успешное удаление задания и то, что оно больше не находится по ID.
+        ","19","Delete exercise","LMS service","2026-11-30","passed","2026-11-30","Delete entity","Exercises","",""
+"","11","Get user me","LMS service","2026-11-30","passed","2026-11-30","Get entity","Users","",""
+"","467","Create user","LMS service","2026-11-30","passed","2026-11-30","Create entity","Users","",""
+"
+        Тест проверяет успешное обновление данных задания.
+        ","18","Update exercise","LMS service","2026-11-30","passed","2026-11-30","Update entity","Exercises","",""
+"
+        Тест проверяет успешное получение списка заданий для конкретного курса.
+        ","11","Get exercises","LMS service","2026-11-30","passed","2026-11-30","Get entities","Exercises","",""
+"
+        Тест проверяет успешное создание нового курса.
+        ","24","Create course","LMS service","2026-11-30","passed","2026-11-30","Create entity","Courses","",""
+"","470","Login with correct email and password","LMS service","2026-11-30","passed","2026-11-30","Login","Authentication","",""
+"","10","Get file","LMS service","2026-11-30","passed","2026-11-30","Get entity","Files","",""
+"","22","Create file with empty directory","LMS service","2026-11-30","passed","2026-11-30","Validate entity","Files","",""
+"
+        Тест проверяет успешное получение данных созданного задания.
+        ","11","Get exercise","LMS service","2026-11-30","passed","2026-11-30","Get entity","Exercises","",""
+"
+        Тест проверяет, что API возвращает ошибку 422 при передаче невалидного UUID.
+        ","14","Get file with incorrect file id","LMS service","2026-11-30","passed","2026-11-30","Validate entity","Files","",""
+"
+        Тест проверяет получение списка курсов пользователя.
+        ","15","Get courses","LMS service","2026-11-30","passed","2026-11-30","Get entities","Courses","",""
+"","462","Create user","LMS service","2026-11-30","passed","2026-11-30","Create entity","Users","",""
+"","16","Delete file","LMS service","2026-11-30","passed","2026-11-30","Delete entity","Files","",""
+"","245","Create user","LMS service","2026-11-30","passed","2026-11-30","Create entity","Users","",""
+"","239","Create file with empty filename","LMS service","2026-11-30","passed","2026-11-30","Validate entity","Files","",""
+"
+        Тест проверяет успешное обновление данных курса.
+        ","47","Update course","LMS service","2026-11-30","passed","2026-11-30","Update entity","Courses","",""
+"
+        Тест проверяет успешное создание нового задания.
+        ","14","Create exercise","LMS service","2026-11-30","passed","2026-11-30","Create entity","Exercises","",""
+"","243","Create file","LMS service","2026-11-30","passed","2026-11-30","Create entity","Files","",""

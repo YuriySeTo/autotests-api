@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTMwVDA0OjEyOjI3LjgyNDg0NiIsInVzZXJfaWQiOiI3M2Q4NGM2Zi0wYjI4LTQ1NjctODE5MS05Njg4ODU2OWVhYzAifQ.aHPO2VwNo0TPMo80eU_yYyzYrKdXopcOQ005WwcZtXE' \
+  -H 'content-length: 392' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Lawyer word sister since thank trouble.","maxScore":61,"minScore":21,"description":"Discover current attorney myself. Fight training work happen discuss city.\nMoment account over notice. Miss choose return policy effect guy.\nCut spring try.","estimatedTime":"8 weeks","previewFileId":"54907ad5-eb2c-4dd1-ac9d-0d93a67d112d","createdByUserId":"73d84c6f-0b28-4567-8191-96888569eac0"}'

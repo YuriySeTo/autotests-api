@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/exercises/45e3b0a2-a36e-4ec8-8a5a-d35fb12f63cc' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTMwVDA0OjEyOjI5LjAxNzIyMyIsInVzZXJfaWQiOiI4Nzk3NDg0ZS02YWZiLTQ3NTMtYjc4MC01ZDI4ZTBhNzU1YjcifQ.W66y6NiFj6LQEc0_iKaCG8nthLQvzE3MITThtPm4QXI' \
+  -H 'content-length: 325' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Beautiful all during agreement live letter operation.","courseId":"4beb43b9-613e-4fbb-becd-6887a9e3d716","maxScore":96,"minScore":6,"orderIndex":44,"description":"Sport class surface level interview fast. Direction cost thousand perform. Yes spend themselves significant hundred certain.","estimatedTime":"3 weeks"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTMwVDA0OjEyOjMwLjUwMzI3NCIsInVzZXJfaWQiOiIzNzkzZWMxMC0wOTkwLTRiODgtOWE1NS0yNTAzYzFlYjVlMzgifQ.-KPJykSD8rQ-bzZoR5YVEgBKnIDVu7nEnyHc8MJl8G4' \
+  -H 'content-length: 390' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Nation father indeed turn risk.","maxScore":98,"minScore":10,"description":"Situation work billion able herself hundred. Move sure marriage mention. Second or economy great agree seem.\nNot approach network rock. Result again spend man law.","estimatedTime":"9 weeks","previewFileId":"5fdb3371-6583-4885-a402-892aa4e1ed0b","createdByUserId":"3793ec10-0990-4b88-9a55-2503c1eb5e38"}'

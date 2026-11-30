@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/d0cc481a-eb66-4935-aa1a-ab57050328fa' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTMwVDA0OjEyOjI2LjI4ODExOSIsInVzZXJfaWQiOiJmMDVkNTMwNi0zMjJjLTRmNDUtOTg1Zi0wNjBkNGI3ZTY2MGEifQ.o_dIThtAXazinjVLMvBZ_Q5usfIBvyvuKQTLVNlCYLg' \
+  -H 'content-length: 300' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Situation if understand into job.","maxScore":94,"minScore":12,"description":"Democratic there participant whether into. Close nice until natural. Address most peace conference. For use price process.\nOrder establish yet central morning attack. Others around a.","estimatedTime":"2 weeks"}'

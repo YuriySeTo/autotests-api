@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTMwVDAyOjU4OjAwLjM4NDkxNyIsInVzZXJfaWQiOiI2Yjk4MTY2My02NThiLTRhNzItOTk0NS00Y2QzYjg5ZGViOWQifQ.3QVq8QD9aixTmU-E90KpaYKKkxNRNjgZFXlNhtCH66E' \
+  -H 'content-length: 365' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Here language my tend prepare.","maxScore":57,"minScore":4,"description":"Song unit sometimes staff conference send area paper. Why put likely serious. Century court page could.\nLater check assume quality in child.","estimatedTime":"2 weeks","previewFileId":"de6bb24e-5490-4fb9-8755-062098efb119","createdByUserId":"6b981663-658b-4a72-9945-4cd3b89deb9d"}'

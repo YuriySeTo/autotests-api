@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTMwVDAyOjU4OjAyLjE3OTEwNyIsInVzZXJfaWQiOiJjYWJhMzI2NS02MTQyLTQ5ZjMtYTNkZC01NTA2N2RkMjdmOGUifQ.BFaoHip1lPbH5NoBwsUmtm1-z7ySSw56uOpTfGa7Xlw' \
+  -H 'content-length: 415' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Star thing son ability hot cost purpose.","maxScore":54,"minScore":30,"description":"Himself material rich much live information. Between wear west force ground. Chance yard so son however.\nManage still tend pay write yes. Feeling could blood top local concern Mr.","estimatedTime":"5 weeks","previewFileId":"a28a7601-5372-4ee6-92f7-e27ae9f325dd","createdByUserId":"caba3265-6142-49f3-a3dd-55067dd27f8e"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTMwVDAyOjUyOjA5Ljg3MTY3MiIsInVzZXJfaWQiOiI0ZjNjNjdlMi04ZTE1LTQ3ZTctYjk3ZC0zZTcyODFkZmQ3ZGQifQ.S06pIpISy1DlTNewV1l88f5ZEqduC52jIrIAxTeouJA' \
+  -H 'content-length: 391' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Class war together true money fine today loss.","courseId":"c32c8a44-8094-4471-887f-f40c8d28c122","maxScore":63,"minScore":21,"orderIndex":52,"description":"Surface hold college will.\nFinish bank each matter letter culture. Positive citizen close news nearly carry charge easy.\nInvestment prepare thought quickly. Vote he race particular professional.","estimatedTime":"3 weeks"}'
