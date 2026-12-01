@@ -2,6 +2,7 @@ import allure  # Импортируем allure
 from httpx import Response
 
 from clients.api_client import APIClient
+from clients.api_coverage import tracker  # Импортируем трекер
 from clients.exercises.exercises_schema import (
     GetExercisesQuerySchema,
     CreateExerciseRequestSchema,
@@ -12,7 +13,7 @@ from clients.exercises.exercises_schema import (
     UpdateExerciseResponseSchema,
 )
 from clients.private_http_builder import AuthenticationUserSchema, get_private_http_client
-from tools.routes import APIRoutes  #  ДОБАВИЛИ ИМПОРТ
+from tools.routes import APIRoutes  # ДОБАВИЛИ ИМПОРТ
 
 
 class ExercisesClient(APIClient):
@@ -21,6 +22,8 @@ class ExercisesClient(APIClient):
     """
 
     @allure.step("Get exercises by course ID")
+    # Добавили сбор покрытия для эндпоинта GET /api/v1/exercises
+    @tracker.track_coverage_httpx(APIRoutes.EXERCISES)
     def get_exercises_api(self, query: GetExercisesQuerySchema) -> Response:
         """
         Метод получения списка заданий.
@@ -28,10 +31,12 @@ class ExercisesClient(APIClient):
         :param query: Модель с courseId.
         :return: Ответ от сервера в виде объекта httpx.Response
         """
-        # Заменили  путь на APIRoutes.EXERCISES
+        # Заменили путь на APIRoutes.EXERCISES
         return self.get(APIRoutes.EXERCISES, params=query.model_dump(by_alias=True))
 
     @allure.step("Get exercise by ID: {exercise_id}")
+    # Добавили сбор покрытия для эндпоинта GET /api/v1/exercises/{exercise_id}
+    @tracker.track_coverage_httpx(f'{APIRoutes.EXERCISES}/{{exercise_id}}')
     def get_exercise_api(self, exercise_id: str) -> Response:
         """
         Метод получения задания по идентификатору.
@@ -39,10 +44,12 @@ class ExercisesClient(APIClient):
         :param exercise_id: Идентификатор задания.
         :return: Ответ от сервера в виде объекта httpx.Response
         """
-        # Заменили  путь на APIRoutes.EXERCISES
+        # Заменили путь на APIRoutes.EXERCISES
         return self.get(f"{APIRoutes.EXERCISES}/{exercise_id}")
 
     @allure.step("Create new exercise")
+    # Добавили сбор покрытия для эндпоинта POST /api/v1/exercises
+    @tracker.track_coverage_httpx(APIRoutes.EXERCISES)
     def create_exercise_api(self, request: CreateExerciseRequestSchema) -> Response:
         """
         Метод создания задания.
@@ -51,10 +58,12 @@ class ExercisesClient(APIClient):
         description, estimatedTime.
         :return: Ответ от сервера в виде объекта httpx.Response
         """
-        # Заменили  путь на APIRoutes.EXERCISES
+        # Заменили путь на APIRoutes.EXERCISES
         return self.post(APIRoutes.EXERCISES, json=request.model_dump(by_alias=True))
 
     @allure.step("Update exercise by ID: {exercise_id}")
+    # Добавили сбор покрытия для эндпоинта PATCH /api/v1/exercises/{exercise_id}
+    @tracker.track_coverage_httpx(f'{APIRoutes.EXERCISES}/{{exercise_id}}')
     def update_exercise_api(self, exercise_id: str, request: UpdateExerciseRequestSchema) -> Response:
         """
         Метод обновления задания.
@@ -64,13 +73,15 @@ class ExercisesClient(APIClient):
         description, estimatedTime.
         :return: Ответ от сервера в виде объекта httpx.Response
         """
-        # Заменили  путь на APIRoutes.EXERCISES
+        # Заменили путь на APIRoutes.EXERCISES
         return self.patch(
             f"{APIRoutes.EXERCISES}/{exercise_id}",
             json=request.model_dump(by_alias=True, exclude_none=True)
         )
 
     @allure.step("Delete exercise by ID: {exercise_id}")
+    # Добавили сбор покрытия для эндпоинта DELETE /api/v1/exercises/{exercise_id}
+    @tracker.track_coverage_httpx(f'{APIRoutes.EXERCISES}/{{exercise_id}}')
     def delete_exercise_api(self, exercise_id: str) -> Response:
         """
         Метод удаления задания.
@@ -78,7 +89,7 @@ class ExercisesClient(APIClient):
         :param exercise_id: Идентификатор задания.
         :return: Ответ от сервера в виде объекта httpx.Response
         """
-        # Заменили  путь на APIRoutes.EXERCISES
+        # Заменили путь на APIRoutes.EXERCISES
         return self.delete(f"{APIRoutes.EXERCISES}/{exercise_id}")
 
     @allure.step("Get exercises (validated)")
