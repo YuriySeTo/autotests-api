@@ -9,7 +9,6 @@ on:
       - main
 
 jobs:
-  # ДЖОБА 1: Запуск тестов
   run-tests:
     runs-on: ubuntu-latest
 
@@ -20,7 +19,7 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: '3.12'
 
       - name: Clone test server repository
         run: git clone https://github.com/Nikita-Filonov/qa-automation-engineer-api-course.git
@@ -45,37 +44,65 @@ jobs:
 
       - name: Run API tests with pytest and generate Allure results
         run: |
-          pytest -m regression --alluredir=allure-results --numprocesses 2
+          pytest -m regression --alluredir=allure-results --numprocesses=2
 
-      # СОХРАНЯЕМ АРТЕФАКТ (папку с результатами)
-      - name: Upload allure-results artifact
+      # Восстанавливаем историю покрытия из кеша
+      - name: Restore Coverage history
+        uses: actions/cache/restore@v4
+        with:
+          path: coverage-history.json
+          key: coverage-history-${{ github.run_id }}
+          restore-keys: |
+            coverage-history-
+
+      # Генерируем HTML-отчет и обновляем историю
+      - name: Generate Coverage report
+        run: |
+          swagger-coverage-tool save-report
+
+      # Сохраняем историю обратно в кеш
+      - name: Cache Coverage  history
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: coverage-history.json
+          key: coverage-history-${{ github.run_id }}
+
+      # Загружаем HTML-отчет как артефакт
+      - name: Upload Coverage report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: coverage-report
+          path: coverage.html
+
+      - name: Upload Allure results
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: allure-results
           path: allure-results
-          retention-days: 1 # Хранить артефакт 1 день (чтобы не забивать место)
 
-  # ДЖОБА 2: Публикация отчета
   publish-report:
+    if: always()
+    needs: [ run-tests ]
     runs-on: ubuntu-latest
-    needs: run-tests # Запускать только после успешного выполнения run-tests!
 
     steps:
-      # ЗАГРУЖАЕМ АРТЕФАКТ (папку с результатами)
-      - name: Download allure-results artifact
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: gh-pages
+
+      - name: Download Allure results
         uses: actions/download-artifact@v4
         with:
           name: allure-results
           path: allure-results
 
-      - name: Check out repository
-        uses: actions/checkout@v4
-        with:
-          ref: gh-pages
-          path: allure-history
-
-      - name: Generates Allure Report with history
-        uses: simple-elf/allure-report-action@v1.15
+      - name: Generate Allure Report with history
+        uses: simple-elf/allure-report-action@v1.12
         if: always()
         with:
           allure_results: allure-results
@@ -88,4 +115,3 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_branch: gh-pages
           publish_dir: allure-history
-          force_orphan: true

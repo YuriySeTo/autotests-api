@@ -1,11 +1,18 @@
-.idea/
-.venv/
-__pycache__/
-*.pyc
-*.pyo
-*.log
-.env
-*.db
-storage/
+# pycharm
+.idea
+
+# python
+.venv
+__pycache__
+
+# allure
 allure-results
 allure-report
+
+# coverage
+coverage.html
+coverage-results
+coverage-report.json
+coverage-history.json
+
+.DS_Store
