@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTAxVDA1OjMwOjA2LjQ0OTMzMiIsInVzZXJfaWQiOiJlZjEyODhiNC0xZGM2LTRmM2MtOTc5MS05YzRkNDgwYzUzYzEifQ.NnaTdgl3Jvtqrgr2dG-K07WffkGQFSE02axIfyerZIo' \
+  -H 'content-length: 375' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Order exist writer drug argue grow.","maxScore":67,"minScore":15,"description":"Trade difference sure tough feeling run. Large scene young act house total. Sign thing mind.\nOne age could. Today decision suddenly this allow.","estimatedTime":"10 weeks","previewFileId":"f2c1e5ab-f80c-48a6-ae05-7d2a141d4e35","createdByUserId":"ef1288b4-1dc6-4f3c-9791-9c4d480c53c1"}'

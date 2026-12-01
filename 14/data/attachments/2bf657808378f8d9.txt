@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTAxVDA1OjMwOjA4LjM3NjcyMSIsInVzZXJfaWQiOiI4ZGI0M2FjZS1hOThjLTRmNGMtOWM4Ny1iNzVhYzAyNGU2NWUifQ.tt6g4aezNujKrPasVA_3mPUmfPx8Sg0F1PyTGJddu-g' \
+  -H 'content-length: 374' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Site big it and why other.","maxScore":55,"minScore":19,"description":"Daughter thousand positive evening least finish. Pass loss change simple reflect child read. Section fall even radio follow project. Then firm form wait.","estimatedTime":"7 weeks","previewFileId":"c458d382-962c-4203-aeda-4a266b39df94","createdByUserId":"8db43ace-a98c-4f4c-9c87-b75ac024e65e"}'

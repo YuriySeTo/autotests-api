@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/f273107e-cf9d-4659-a2c3-e9dac65104cd' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTAxVDA1OjMwOjA1LjM4OTkxNCIsInVzZXJfaWQiOiJhNTRmZGU5Yy1lMDkyLTQwY2QtYWZjZi1jZDM5OGE0MTY3MzcifQ.5yMW0-mgqPpERxlF2UXAWBpXZOzgrLMsQYXyi55XwVY' \
+  -H 'content-length: 314' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Do think between natural be others.","maxScore":56,"minScore":3,"description":"Safe away eat form wide sort. Mother school produce much mean right history. Loss actually meeting early.\nPay action soldier oil campaign. Great important another individual recognize institution.","estimatedTime":"3 weeks"}'
