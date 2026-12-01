@@ -43,6 +43,9 @@ jobs:
           pip install -r requirements.txt
 
       - name: Run API tests with pytest and generate Allure results
+        env:
+          SWAGGER_COVERAGE_SERVICES: '[{"key": "api-course", "name": "API Course", "tags": ["API", "COURSES"], "repository": "https://github.com/Nikita-Filonov/qa-automation-engineer-api-course", "swagger_url": "http://localhost:8000/openapi.json"}]'
+          SWAGGER_COVERAGE_HTML_REPORT_FILE: "./coverage.html"
         run: |
           pytest -m regression --alluredir=allure-results --numprocesses=2
 
