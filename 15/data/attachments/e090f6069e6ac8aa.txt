@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTAxVDA1OjQxOjMyLjgzMDkxNCIsInVzZXJfaWQiOiJhZDU2MWYzOC1kOWVkLTRhMGUtODE2NS03NDVhNjg3ZTdlYzgifQ.NZ8E2D3vzApXWI0e1dF03JLRggCBCki_ap6MGBSyFCQ' \
+  -H 'content-length: 343' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Together training green remain figure know resource capital.","maxScore":50,"minScore":26,"description":"Toward night seem recent production agree. Practice kid board agreement parent example.","estimatedTime":"10 weeks","previewFileId":"5785b8d6-596b-4d0c-900c-898eee51c58f","createdByUserId":"ad561f38-d9ed-4a0e-8165-745a687e7ec8"}'

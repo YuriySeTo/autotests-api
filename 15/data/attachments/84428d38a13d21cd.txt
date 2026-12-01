@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTAxVDA1OjQxOjMxLjg3OTQ3NSIsInVzZXJfaWQiOiIyMjM5M2ExNy0yOWQyLTQyOWUtYTcxMC05MWJhYWFlMjM2MjIifQ.T8Aaw-zIOk_SRII7EIb5l6ReiD1iRmVDDqJZEOv0pqY' \
+  -H 'content-length: 373' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Job arm ahead sea send these.","maxScore":60,"minScore":27,"description":"Cost defense government watch Mrs show movie full. Between note support least. Event start believe how later research street. Our more Congress unit.","estimatedTime":"6 weeks","previewFileId":"f1d9051e-5cc2-40a8-9437-15b777f45630","createdByUserId":"22393a17-29d2-429e-a710-91baaae23622"}'

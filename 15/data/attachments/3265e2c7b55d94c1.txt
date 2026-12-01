@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTAxVDA1OjQxOjMyLjgzMDkxNCIsInVzZXJfaWQiOiJhZDU2MWYzOC1kOWVkLTRhMGUtODE2NS03NDVhNjg3ZTdlYzgifQ.NZ8E2D3vzApXWI0e1dF03JLRggCBCki_ap6MGBSyFCQ' \
+  -H 'content-length: 349' \
+  -H 'content-type: application/json' \
+  -d '{"title":"System four arrive tax indicate cost.","courseId":"af6cb0f4-9a4d-474d-a5f1-70742999b9b0","maxScore":92,"minScore":9,"orderIndex":31,"description":"Event interview foreign message movement option condition relate. Open thousand commercial art impact.\nMind short his Democrat. Deep memory child decision because.","estimatedTime":"4 weeks"}'

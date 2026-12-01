@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTAxVDA1OjQxOjMzLjEyMDE5MyIsInVzZXJfaWQiOiI3YTAwOTE5MC0yMjQ4LTQ3MTQtODU0OS1mYjg4MjY4ZTFlNWMifQ.Xe8mFIN1sYHiWPo0azXCgu67oL3VWySLMN8O4ZpnjtA' \
+  -H 'content-length: 395' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Capital pressure field sort project especially.","courseId":"4d7dfc58-c59e-4d83-80d4-b7447c5c689f","maxScore":66,"minScore":6,"orderIndex":90,"description":"Green president one star argue. Chair executive try beautiful sound. Early be plan result.\nFund reach with behavior others federal tree. Begin kitchen any modern. Idea lot important artist knowledge.","estimatedTime":"5 weeks"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTAxVDA1OjQxOjM0LjE5NDQzNCIsInVzZXJfaWQiOiIyNWM3YzU1Yy0wOTI4LTRkOTUtYTY5Yy01YWRkYTAwNDJiMjEifQ.vCPsGtc41wxv5JGidqR6uNqFZS5vqKhFdhEo-RVihvY' \
+  -H 'content-length: 361' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Project financial drop goal statement little will.","maxScore":64,"minScore":13,"description":"Goal bill shoulder financial. Region protect generation tend region body. Nearly cost cultural how talk rise within.","estimatedTime":"9 weeks","previewFileId":"e69aad8f-391d-49ae-a410-bb93b7645919","createdByUserId":"25c7c55c-0928-4d95-a69c-5adda0042b21"}'

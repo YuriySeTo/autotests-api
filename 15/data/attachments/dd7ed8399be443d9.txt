@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTAxVDA1OjQxOjM0LjQ4MzEwNCIsInVzZXJfaWQiOiJiYmQwMzM2ZS05MzQ1LTQyYTAtYTVjMC1jYTVkMjRkN2JiNTMifQ.a7Dol6hcG4ASdon-iE78eN3sA8z68zPXwY1yLg2548Y' \
+  -H 'content-length: 404' \
+  -H 'content-type: application/json' \
+  -d '{"title":"System century month draw suggest return on forget.","maxScore":78,"minScore":1,"description":"Democratic loss language town eight manage major. Interesting crime character food father.\nBehind maybe training long such should store. Subject me read head.","estimatedTime":"3 weeks","previewFileId":"b53b2a81-557f-46e0-9fba-1e720c907064","createdByUserId":"bbd0336e-9345-42a0-a5c0-ca5d24d7bb53"}'
