@@ -66,7 +66,7 @@ jobs:
           swagger-coverage-tool save-report
 
       # Сохраняем историю обратно в кеш
-      - name: Cache Coverage  history
+      - name: Cache Coverage history
         if: always()
         uses: actions/cache/save@v4
         with:
@@ -107,17 +107,18 @@ jobs:
           path: allure-results
 
       - name: Generate Allure Report with history
-        uses: simple-elf/allure-report-action@v1.15  # Обновили версию
+        uses: simple-elf/allure-report-action@v1.15
         if: always()
         with:
           allure_results: allure-results
           allure_history: allure-history
 
+      # ЗАМЕНИЛИ PEACEIRIS НА JAMESIVES
       - name: Deploy report to Github Pages
         if: always()
-        uses: peaceiris/actions-gh-pages@v4
+        uses: JamesIves/github-pages-deploy-action@v4
         with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_branch: gh-pages
-          publish_dir: allure-history
-          force_orphan: true  # Добавили, чтобы не было ошибки src refspec
+          token: ${{ secrets.GITHUB_TOKEN }}
+          branch: gh-pages
+          folder: allure-history
+          clean: true
