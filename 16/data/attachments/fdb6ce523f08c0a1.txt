@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTAyVDAzOjE0OjI0LjM5MDkzMyIsInVzZXJfaWQiOiI1ZTA4NzhlNS03YWY3LTQ3Y2YtOTA1Ny1lMjgzNjU0OWRiYzYifQ.7GghUerI9HxY7_Oc3kZoi42Xxk8t-hPupzYfC39R8Bs' \
+  -H 'content-length: 409' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Score bag than understand.","maxScore":70,"minScore":22,"description":"Either successful start draw bring. Require religious this direction.\nFinal federal ball stage nice admit poor. Second side all although. Happy for election I.\nWhere anyone kid practice.","estimatedTime":"5 weeks","previewFileId":"e4e046ab-dce6-4618-ac90-5b45c39fdec6","createdByUserId":"5e0878e5-7af7-47cf-9057-e2836549dbc6"}'

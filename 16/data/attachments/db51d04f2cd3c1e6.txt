@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTAyVDAzOjE0OjIxLjk0MzgwMCIsInVzZXJfaWQiOiJkZmNkOGVmNC00ZTNjLTQ4MmYtYjBjMS1lOTMzNzhlMDU0ZjIifQ.T36O-Vkl-WAcjmvF9lrdvouT0uQC7p-ohalnL92VitM' \
+  -H 'content-length: 434' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Bill middle cut special nation believe.","maxScore":69,"minScore":24,"description":"His maybe determine politics around of. Road just bag expert.\nPut indicate general six. The financial exactly stop already forward. Employee weight generation life southern continue since discussion.","estimatedTime":"4 weeks","previewFileId":"f4a9b0a6-6ba5-4233-a521-437f772eaf25","createdByUserId":"dfcd8ef4-4e3c-482f-b0c1-e93378e054f2"}'

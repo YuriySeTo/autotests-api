@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTAyVDAzOjE0OjI0LjM5MDkzMyIsInVzZXJfaWQiOiI1ZTA4NzhlNS03YWY3LTQ3Y2YtOTA1Ny1lMjgzNjU0OWRiYzYifQ.7GghUerI9HxY7_Oc3kZoi42Xxk8t-hPupzYfC39R8Bs' \
+  -H 'content-length: 278' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Program wall traditional.","courseId":"d3465a62-ee81-4442-ac4b-47300849f699","maxScore":89,"minScore":5,"orderIndex":56,"description":"Rest trial analysis truth western a. Enough these white. Cost network short make city training from turn.","estimatedTime":"8 weeks"}'

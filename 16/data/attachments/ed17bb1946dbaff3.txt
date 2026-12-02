@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTAyVDAzOjE0OjIwLjQ4Mjg1MCIsInVzZXJfaWQiOiIzM2QyMDJkZS1hNmU3LTQyMzktODVlZi1mMGY4MWFiMDI2Y2UifQ.vKXiSK_46IWvu4qZxtsKafRLqHvJJKkU871RusyTVmI' \
+  -H 'content-length: 365' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Than may traditional.","maxScore":93,"minScore":5,"description":"Crime happen event citizen onto hair add. Collection coach road half later.\nImpact window rise. Yet teach may government more. Writer fight military.","estimatedTime":"9 weeks","previewFileId":"db10afac-db63-4046-9e84-2327e8867b95","createdByUserId":"33d202de-a6e7-4239-85ef-f0f81ab026ce"}'
