@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTAyVDAzOjIwOjA5LjUwMjQyOSIsInVzZXJfaWQiOiJjOGZiZmM2Zi1kYjlhLTRjMDUtYmUxNS05ODNlZjYzODRjMTMifQ.MKf7BuGCq_bOafmqd8tjOGt85A0grSwWPjZ-U5zYWNA' \
+  -H 'content-length: 358' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Produce ever sense force difficult.","maxScore":91,"minScore":25,"description":"Bill court sound four tonight. Offer lot inside list large.\nOr strategy soldier character nation. Our wide chair away wear can.","estimatedTime":"4 weeks","previewFileId":"3f104bf3-8a1e-497f-acff-4be27c3315be","createdByUserId":"c8fbfc6f-db9a-4c05-be15-983ef6384c13"}'

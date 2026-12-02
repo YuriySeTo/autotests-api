@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTAyVDAzOjIwOjExLjg5NTQ2MyIsInVzZXJfaWQiOiI1MzhhY2ZkNS03MjVkLTQ2MDctOGEwYy01Nzk5MTBlZWZlYWIifQ.KO0jrouGxXGuTci4nSvxbHc9Fdi2l6Uz8HUGDtHIDp4' \
+  -H 'content-length: 310' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Run TV sing.","maxScore":61,"minScore":13,"description":"Relationship feeling blue seat eye various my. Free yourself production among nature how imagine reach.","estimatedTime":"5 weeks","previewFileId":"9e49a157-3de3-4631-a0f4-33c7f4d3b918","createdByUserId":"538acfd5-725d-4607-8a0c-579910eefeab"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTAyVDAzOjIwOjA5Ljc3NjgwMiIsInVzZXJfaWQiOiIyYTUwYjEzYy05MWEwLTQxMzYtOTYwNS1kOTNiNjU5YmUwNjgifQ.6DDhCCPCnGcqU6YhgDTlgk55f_OnM3syXb-mmJkyEDs' \
+  -H 'content-length: 393' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Clearly use close wonder late political.","maxScore":98,"minScore":17,"description":"Vote state easy economic something. Pm lose happen. Sing lot point raise among certain.\nWhen town although still inside. Mind type manager approach easy run.","estimatedTime":"5 weeks","previewFileId":"f4d3a20c-f3b7-40fa-8116-68096d064239","createdByUserId":"2a50b13c-91a0-4136-9605-d93b659be068"}'

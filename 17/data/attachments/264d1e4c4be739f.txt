@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/b090bd2b-dee1-4916-a30a-467aa43cb78a' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTAyVDAzOjIwOjA4LjAyNTUxMCIsInVzZXJfaWQiOiI0MjkyYWRlMC1kZGM3LTRkOWEtODIwNy0zNWVjY2ZmYThmODgifQ.s98lLIRe8LVP5JPC--VwajRVQ7-3ZFmORdOgCrI2J-8' \
+  -H 'content-length: 232' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Education economy bring trip crime.","maxScore":96,"minScore":19,"description":"Use put enjoy upon special fish major. Lot gas another another it old choice hotel. Relationship natural but year.","estimatedTime":"9 weeks"}'

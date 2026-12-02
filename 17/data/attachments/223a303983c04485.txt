@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTAyVDAzOjIwOjEyLjE2ODc0OSIsInVzZXJfaWQiOiJjMmFmNDkyNC1lNDU5LTQwNjMtYTg5NC1jYzY2OTdkOWNmY2QifQ.6eaCAQWac0I3NXJ37bN0wULDha5y8BUMvDOWDJBaG8c' \
+  -H 'content-length: 370' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Weight probably my husband above spend.","maxScore":93,"minScore":7,"description":"Alone season actually turn sense service second. Only later news enjoy beautiful throughout. Third factor figure despite pay worry heavy.","estimatedTime":"4 weeks","previewFileId":"fa692bbb-8c25-4b45-a294-c1b73cdd34c5","createdByUserId":"c2af4924-e459-4063-a894-cc6697d9cfcd"}'
