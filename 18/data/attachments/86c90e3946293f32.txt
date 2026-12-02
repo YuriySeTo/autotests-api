@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTAyVDA0OjAyOjM5Ljk0MjUzNiIsInVzZXJfaWQiOiI2NTJhNzNjNS03YTk1LTQwMDAtOTgzYi1iNTAzZmFiZTVhMDUifQ.zrEPqQzC7eLcSzVRofEOsPYl3NKULUK9MfZLq8xF2Lk' \
+  -H 'content-length: 327' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Staff project play hot.","maxScore":62,"minScore":11,"description":"Learn for specific experience top main. Something small amount sell tell. Executive different prevent return.","estimatedTime":"5 weeks","previewFileId":"554cc145-9aa7-4e1f-a37c-18dd569623a7","createdByUserId":"652a73c5-7a95-4000-983b-b503fabe5a05"}'

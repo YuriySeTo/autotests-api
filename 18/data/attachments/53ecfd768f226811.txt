@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTAyVDA0OjAyOjQxLjIyMzM4MCIsInVzZXJfaWQiOiJiMDM2ZjZjNy1mMmZlLTRiNGQtYmJkYS00M2E3ZDUzMGI1MDIifQ.jVbWHw8fpVdM0k5i2nnUCAdR7B2vwFFsnjg08c3TO_Y' \
+  -H 'content-length: 244' \
+  -H 'content-type: application/json' \
+  -d '{"title":"If rise foreign speech even dark.","courseId":"2f648029-8474-4919-9e1f-19d159f6f9c6","maxScore":59,"minScore":30,"orderIndex":1,"description":"Him although because.\nVarious argue far long year of military.","estimatedTime":"5 weeks"}'
