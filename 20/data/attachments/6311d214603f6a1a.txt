@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTAyVDA0OjE2OjMxLjMwMjM4MCIsInVzZXJfaWQiOiIxNjJmNWE4MC01MGY0LTQ1M2QtOWQ4Ny1lNDNhN2UxNjVmYTcifQ.yTBBGLCFI8lZtnRv5UN0jQ2EWH9Godjly6r4vMKYGT4' \
+  -H 'content-length: 420' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Detail fill camera charge one.","maxScore":65,"minScore":8,"description":"Many to if weight say as training agree. But stuff art available.\nWay myself bag three either big vote. About forward great friend. Factor debate cover theory information interview remain school.","estimatedTime":"8 weeks","previewFileId":"9b65885a-bdac-4ff0-9055-5a4f2578a5d4","createdByUserId":"162f5a80-50f4-453d-9d87-e43a7e165fa7"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTAyVDA0OjE2OjMzLjg1OTI2OSIsInVzZXJfaWQiOiIyNjg1MWQyZS0xZjg2LTQzNTEtOWU0YS0zNTVjM2ViZWRlZjcifQ.tGyyVHOvx0lH3gFlLJ86BpdEkVgXGPezzNB_4OD-F9U' \
+  -H 'content-length: 326' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Across beautiful admit others discover few myself.","courseId":"d1d1cfab-1b79-4bec-a3f9-2caf155e0d82","maxScore":60,"minScore":18,"orderIndex":71,"description":"Individual board message beautiful. Nice tough maintain community among wife history. Million market particularly someone sing.","estimatedTime":"9 weeks"}'

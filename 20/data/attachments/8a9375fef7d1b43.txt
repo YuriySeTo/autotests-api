@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTAyVDA0OjE2OjMyLjU5NTczMyIsInVzZXJfaWQiOiIwN2M0Nzk1OS0zZWRlLTQ5NGEtOGQ2ZC03NjYzYTQ2ZDIwM2MifQ.FCiIG2t8btf9BVUUMSio7-WKky36Paq2zIF8rQduI6E' \
+  -H 'content-length: 431' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Can read will their nor hospital fund.","maxScore":71,"minScore":19,"description":"Season parent everything marriage might six. Choice note good myself answer environment.\nIndividual majority just buy more. Test art themselves song.\nPresident lay win our suggest affect material.","estimatedTime":"8 weeks","previewFileId":"42692cf3-4654-41cc-95b5-1a070b349500","createdByUserId":"07c47959-3ede-494a-8d6d-7663a46d203c"}'

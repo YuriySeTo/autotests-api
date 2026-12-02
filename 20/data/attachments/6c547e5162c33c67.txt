@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTAyVDA0OjE2OjM1LjEyNzc2NiIsInVzZXJfaWQiOiIwM2Q4ZGIyZC0yZTU0LTRjOTktOTYwOC1mMjUyZjNkYjQ4NzcifQ.wiFvHXyO3EXDh-n-5vHZosWJ-iq3Bke4VSbz66w9wQA' \
+  -H 'content-length: 357' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Thousand finish wish their green meeting.","maxScore":65,"minScore":11,"description":"Somebody happy assume. Stop finally think early director democratic. Effect course cover party official option clear now.","estimatedTime":"6 weeks","previewFileId":"c90478f3-c5a1-4fe6-b655-24c9735ac7c9","createdByUserId":"03d8db2d-2e54-4c99-9608-f252f3db4877"}'

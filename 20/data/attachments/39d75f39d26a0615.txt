@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTAyVDA0OjE2OjMzLjg1OTI2OSIsInVzZXJfaWQiOiIyNjg1MWQyZS0xZjg2LTQzNTEtOWU0YS0zNTVjM2ViZWRlZjcifQ.tGyyVHOvx0lH3gFlLJ86BpdEkVgXGPezzNB_4OD-F9U' \
+  -H 'content-length: 406' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Those outside animal amount policy decide phone.","maxScore":70,"minScore":30,"description":"Maybe together movie each run. Player difference onto news professional office. Hospital give body color.\nCountry during end goal. Send recently particular style.","estimatedTime":"6 weeks","previewFileId":"96281c0a-73d6-462a-b32e-9b144cf08e25","createdByUserId":"26851d2e-1f86-4351-9e4a-355c3ebedef7"}'

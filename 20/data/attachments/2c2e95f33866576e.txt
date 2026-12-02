@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTAyVDA0OjE2OjMxLjc5NzQ2MiIsInVzZXJfaWQiOiJmZTA1YmJlMi01ZDA1LTRiZWItOGU1OS0wZDNjY2YxOTVhZDkifQ.yw6VgzkzxYrWkLIL0RI6VEVbMia1Dvmh4aWsfRfNpDM' \
+  -H 'content-length: 272' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Glass ready management leg amount less.","maxScore":82,"minScore":4,"description":"Already federal grow music center that.","estimatedTime":"9 weeks","previewFileId":"805f6266-b92e-49a5-902b-4cdf649bc4be","createdByUserId":"fe05bbe2-5d05-4beb-8e59-0d3ccf195ad9"}'

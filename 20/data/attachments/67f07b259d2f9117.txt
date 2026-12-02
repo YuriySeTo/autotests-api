@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTAyVDA0OjE2OjM0Ljg5MTg5NSIsInVzZXJfaWQiOiJiMzJjODc5MC02NGFmLTQxZjgtYmI1OS1lZGRjZWRmMjQxZTYifQ.4lGqInraAPw5DztZzjgWalLFimegcFUqR0_bv3xJo9w' \
+  -H 'content-length: 361' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Data challenge can how animal.","maxScore":89,"minScore":17,"description":"Responsibility degree give sometimes heart practice. Thought blue four key society turn.\nFor six third. Receive agency piece life best.","estimatedTime":"6 weeks","previewFileId":"aee22cfa-92c4-427a-b45e-2fd8fa989c17","createdByUserId":"b32c8790-64af-41f8-bb59-eddcedf241e6"}'

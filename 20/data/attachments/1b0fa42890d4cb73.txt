@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/f0d40d04-15cf-43fa-93bd-5790418d8114' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTAyVDA0OjE2OjMxLjMwMjM4MCIsInVzZXJfaWQiOiIxNjJmNWE4MC01MGY0LTQ1M2QtOWQ4Ny1lNDNhN2UxNjVmYTcifQ.yTBBGLCFI8lZtnRv5UN0jQ2EWH9Godjly6r4vMKYGT4' \
+  -H 'content-length: 290' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Card race crime build.","maxScore":57,"minScore":17,"description":"His ball brother lose. Mean term will question. Reality bed require.\nMother strategy medical read may relationship into. Second somebody play miss answer. Inside smile discuss one all.","estimatedTime":"5 weeks"}'

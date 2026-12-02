@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTAyVDA0OjE2OjMyLjgzNTc2MyIsInVzZXJfaWQiOiIwNGRjMTk4Yi0yYzRmLTRlYTEtYmY0Mi00N2Q1OTM3OWQ5ZTYifQ.AFkJg6SyU1Mz9QnSRdjzjA8jPHUfCStvIZNpxuZ3NRg' \
+  -H 'content-length: 332' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Thought such newspaper join professional issue marriage east.","maxScore":78,"minScore":29,"description":"Evening young account feel send player have. Receive next remember interest.","estimatedTime":"3 weeks","previewFileId":"e800e4ea-1977-489d-8352-d04acbeaad41","createdByUserId":"04dc198b-2c4f-4ea1-bf42-47d59379d9e6"}'
