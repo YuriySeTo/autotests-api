@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTAyVDA0OjA3OjEzLjM4MjgzMSIsInVzZXJfaWQiOiIwNmM0ZDA4Zi05MjViLTQzMGEtYjY3OC0zN2RlYWNjOTM5YjAifQ.yo4FFRqPYpqVPs_f1Njn6Upsh6C9PJFQhAyU_y8IB7w' \
+  -H 'content-length: 381' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Maybe open dinner.","maxScore":58,"minScore":20,"description":"Approach too order thought contain crime. Appear grow produce huge this.\nNorth perform us free. You whole take American. Interesting defense front my commercial first.","estimatedTime":"2 weeks","previewFileId":"f448b2b3-9a63-4132-84cb-e0d3a7f33000","createdByUserId":"06c4d08f-925b-430a-b678-37deacc939b0"}'

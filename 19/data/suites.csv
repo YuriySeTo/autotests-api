@@ -1,0 +1,38 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"
+        Тест проверяет успешное создание нового курса.
+        ","35","Create course","LMS service","2026-12-02","passed","2026-12-02","Create entity","Courses","",""
+"
+        Тест проверяет успешное получение данных созданного задания.
+        ","24","Get exercise","LMS service","2026-12-02","passed","2026-12-02","Get entity","Exercises","",""
+"
+        Тест проверяет успешное обновление данных задания.
+        ","23","Update exercise","LMS service","2026-12-02","passed","2026-12-02","Update entity","Exercises","",""
+"
+        Тест проверяет получение списка курсов пользователя.
+        ","297","Get courses","LMS service","2026-12-02","passed","2026-12-02","Get entities","Courses","",""
+"","282","Create file with empty directory","LMS service","2026-12-02","passed","2026-12-02","Validate entity","Files","",""
+"","537","Create user","LMS service","2026-12-02","passed","2026-12-02","Create entity","Users","",""
+"
+        Тест проверяет успешное получение списка заданий для конкретного курса.
+        ","22","Get exercises","LMS service","2026-12-02","passed","2026-12-02","Get entities","Exercises","",""
+"
+        Тест проверяет успешное создание нового задания.
+        ","26","Create exercise","LMS service","2026-12-02","passed","2026-12-02","Create entity","Exercises","",""
+"","557","Create user","LMS service","2026-12-02","passed","2026-12-02","Create entity","Users","",""
+"","556","Create user","LMS service","2026-12-02","passed","2026-12-02","Create entity","Users","",""
+"","33","Create file","LMS service","2026-12-02","passed","2026-12-02","Create entity","Files","",""
+"","549","Login with correct email and password","LMS service","2026-12-02","passed","2026-12-02","Login","Authentication","",""
+"","17","Get file","LMS service","2026-12-02","passed","2026-12-02","Get entity","Files","",""
+"","282","Create file with empty filename","LMS service","2026-12-02","passed","2026-12-02","Validate entity","Files","",""
+"
+        Тест проверяет, что API возвращает ошибку 422 при передаче невалидного UUID.
+        ","280","Get file with incorrect file id","LMS service","2026-12-02","passed","2026-12-02","Validate entity","Files","",""
+"","12","Get user me","LMS service","2026-12-02","passed","2026-12-02","Get entity","Users","",""
+"
+        Тест проверяет успешное обновление данных курса.
+        ","309","Update course","LMS service","2026-12-02","passed","2026-12-02","Update entity","Courses","",""
+"","295","Delete file","LMS service","2026-12-02","passed","2026-12-02","Delete entity","Files","",""
+"
+        Тест проверяет успешное удаление задания и то, что оно больше не находится по ID.
+        ","325","Delete exercise","LMS service","2026-12-02","passed","2026-12-02","Delete entity","Exercises","",""

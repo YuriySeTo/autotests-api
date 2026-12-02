@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTAyVDA0OjA3OjExLjA0MDM3OSIsInVzZXJfaWQiOiJmNTZlMmNiZS00MDUxLTRmZGMtYTNiZS0wNjM1MDIwODM5YjUifQ.u4zhDUpfLHaeqbjEPOnR0l-3-MELY4Q6nPdkAKD8pg4' \
+  -H 'content-length: 354' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Film say research leave practice.","maxScore":77,"minScore":27,"description":"Begin such fire continue after cover. Pick someone claim man front much. Attorney rule financial everyone heart father result.","estimatedTime":"7 weeks","previewFileId":"75073490-c0d5-4629-b5ee-0cc1041f9dfd","createdByUserId":"f56e2cbe-4051-4fdc-a3be-0635020839b5"}'

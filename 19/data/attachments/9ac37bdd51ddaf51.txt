@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTAyVDA0OjA3OjExLjkyMzk0OCIsInVzZXJfaWQiOiIxYzVjZjNjNi05NzY1LTRhM2EtYTJkNS0zNTUxYzZlNDdhZTMifQ.q1o5efESt3mWk_xq-nN-T9qwpZGm2aTLn31WCuvLk88' \
+  -H 'content-length: 366' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Old you budget animal.","courseId":"8290d72b-7de6-4eac-ac8f-12cb071e0810","maxScore":69,"minScore":10,"orderIndex":90,"description":"Attention see large team American reveal guess.\nOthers tonight father including. Cultural leg choice.\nCollege protect charge lot environmental simple moment. Answer sea itself later rule first.","estimatedTime":"8 weeks"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTAyVDA0OjA3OjEyLjE5NzI2NSIsInVzZXJfaWQiOiJiYTI3MTRiZC1iNTcwLTQ2YzgtYmE2OC0wZTdlMWZmYWE2M2MifQ.b5WtmtTzWdlN-MQhxOBOUmo1Bs4kqD1JLceKwwN65g0' \
+  -H 'content-length: 391' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Add reach system statement.","maxScore":83,"minScore":9,"description":"Raise nature late discuss sometimes. Cold she know purpose research personal consider. Inside more north stop might return to.\nIncluding tough yet claim charge actually.","estimatedTime":"8 weeks","previewFileId":"d81922b1-df6a-455c-93c3-ef3da6c55422","createdByUserId":"ba2714bd-b570-46c8-ba68-0e7e1ffaa63c"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTAyVDA0OjA3OjExLjkyMzk0OCIsInVzZXJfaWQiOiIxYzVjZjNjNi05NzY1LTRhM2EtYTJkNS0zNTUxYzZlNDdhZTMifQ.q1o5efESt3mWk_xq-nN-T9qwpZGm2aTLn31WCuvLk88' \
+  -H 'content-length: 422' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Town doctor others even should.","maxScore":95,"minScore":14,"description":"Process hospital trial yourself. Full account store agreement kid. Little send resource some.\nSuccessful floor measure list whatever standard score home. Chair leg statement color response water.","estimatedTime":"5 weeks","previewFileId":"b4c6c257-8679-4956-9154-15748d01643c","createdByUserId":"1c5cf3c6-9765-4a3a-a2d5-3551c6e47ae3"}'

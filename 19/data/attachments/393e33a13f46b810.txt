@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/d37d72da-38d1-483a-a805-54d5d551fe87' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTAyVDA0OjA3OjA5LjU2MjgzMiIsInVzZXJfaWQiOiI2ZmQxODQyZC1mYTEwLTRmYmUtOTJhZS1mNTg0MmUwMTU1ZjcifQ.cxl86r3JFFAORaZ38aO6vgDPiAlOz4SI39ausGmo1QI' \
+  -H 'content-length: 245' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Check trouble music discover bring face wall.","maxScore":62,"minScore":16,"description":"Rest population business song part policy professional. Coach as receive discover. Something land win break economic.","estimatedTime":"7 weeks"}'

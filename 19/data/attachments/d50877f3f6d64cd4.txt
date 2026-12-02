@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTAyVDA0OjA3OjEwLjQyOTc1MCIsInVzZXJfaWQiOiI5ZTk1OWMzNS1mNWVhLTRkNTMtYjllZS01ZWNlNTY1NjRmOTgifQ.L-hOmJl7R2FprscqidGsCYLgINTjp3k0Uw45QBX2UJs' \
+  -H 'content-length: 375' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Base really he growth.","maxScore":96,"minScore":19,"description":"War within development majority.\nRecord create then yourself. Work cup life church bar. Word girl you large arm. Treat sure son moment finally charge assume.","estimatedTime":"9 weeks","previewFileId":"90e92539-10e6-46e7-a66c-8ed7cf8b1672","createdByUserId":"9e959c35-f5ea-4d53-b9ee-5ece56564f98"}'
